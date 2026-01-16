@@ -1,0 +1,46 @@
+✅ Name:
+Hello everyone! My name is Hamza Ranjha.
+
+✅ Preferred Nickname:
+You can call me Hamza.
+
+🎓 Academic Background
+
+✅ Major:
+I’m currently studying Computer Science.
+
+✅ University:
+I am a student at [Your University Name].
+
+✅ Current Year of Study:
+I am in my [e.g., 3rd year / final year] of my degree program.
+
+💻 Tech Interests
+
+I have a strong interest in technology, especially:
+
+Web Development
+
+Mobile App Development
+
+Backend Development
+
+Problem Solving using C++ and Data Structures
+
+I enjoy learning how systems work behind the scenes and building practical applications.
+
+🎯 Hobbies & Interests
+
+Outside of tech, I enjoy:
+
+Gaming
+
+Exploring new technologies
+
+Learning new skills
+
+Spending time online discovering tech content
+
+
+
+I’m excited to be part of this internship, learn from everyone here, and collaborate with you all. Looking forward to a great experience together. Thank you!
